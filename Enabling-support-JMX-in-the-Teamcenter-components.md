@@ -1,4 +1,4 @@
-# **For FSC:**
+**# For FSC:**
 
 bin\TcFSCService.exe -install "%SERVICE_NAME%" %FSC_JVM% -Xms%FSC_MEM% -Xmx%FSC_MEM% -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=**9010**
 -Dcom.sun.management.jmxremote.local.only=false -Dcom.sun.management.jmxremote.authenticate=false
