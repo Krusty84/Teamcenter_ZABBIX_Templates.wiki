@@ -9,7 +9,7 @@ bin\TcFSCService.exe -install "%SERVICE_NAME%" %FSC_JVM% -Xms%FSC_MEM% -Xmx%FSC_
 
 in mgrenv.bat or in Installmgr.bat (for installing Pool Manager as daemon):
 
-set JVM_OPTS=%SERVER% %JAVA_MEM_ARGS% %JacORB_ARGS% -Djava.net.preferIPv4Stack=true -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=**9040 **-Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Dcom.teamcenter.jeti.util.log.category=ServerManager -Djava.class.path="%CLASSPATH%" -Djava.library.path="%REL_LOC%"
+set JVM_OPTS=%SERVER% %JAVA_MEM_ARGS% %JacORB_ARGS% -Djava.net.preferIPv4Stack=true -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=**9040** -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Dcom.teamcenter.jeti.util.log.category=ServerManager -Djava.class.path="%CLASSPATH%" -Djava.library.path="%REL_LOC%"
 
 **# For Web-Tier:**
 
@@ -24,4 +24,4 @@ set SERVER_CLASS=weblogic.Server
 
 set JAVA_PROPERTIES=%JAVA_PROPERTIES% %WLP_JAVA_PROPERTIES%
 
-set JAVA_OPTIONS=%JAVA_OPTIONS% -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=**9020 **-Dcom.sun.management.jmxremote.local.only=false -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false %JAVA_PROPERTIES%
+set JAVA_OPTIONS=%JAVA_OPTIONS% -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=**9020** -Dcom.sun.management.jmxremote.local.only=false -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false %JAVA_PROPERTIES%
